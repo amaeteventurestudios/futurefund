@@ -1,0 +1,11 @@
+{
+  "name": "futurefund",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5"
+  }
+}

@@ -1,0 +1,1 @@
+const fs=require('node:fs');const sharp=require('sharp');async function build(){fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('index.html','dist/index.html');await sharp('og.svg').png().toFile('dist/og.png');}build().catch(e=>{console.error(e);process.exit(1)});
